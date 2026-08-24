@@ -1,0 +1,27 @@
+lib/clean/system.sh
+  s_1ee074a6545d5b::t_a4ebec19e999a2 122,124-135,137-140,247-250
+  s_1ee074a6545d5b::t_2bd129360f77db 123,136
+lib/core/timeouts.sh
+  s_1ee074a6545d5b::t_2bd129360f77db 22,68
+README.md
+  s_1ee074a6545d5b::t_2bd129360f77db 120
+tests/clean_core.bats
+  s_1ee074a6545d5b::t_a4ebec19e999a2 662-667,669,671,673-681
+  s_1ee074a6545d5b::t_2bd129360f77db 668,670,672
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.15",
+  "base_commit_sha": "016f6bf31564539fe64f78b55988cecc80c732cb",
+  "prompts": {},
+  "sessions": {
+    "s_1ee074a6545d5b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a032a3-350b-70f1-869e-e9157ff78ec1",
+        "model": "gpt-5.6-terra"
+      },
+      "human_author": "Matheus Apolonio <matheus.apolonio@hotmail.com>"
+    }
+  }
+}
